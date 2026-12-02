@@ -96,8 +96,8 @@ export const HERO_IMAGE = {
 };
 
 export const HERITAGE_IMAGE = {
-  src: '/images/IMG_8216.jpg',
-  alt: 'Giraffe Tree Service crew standing with their crane after a removal',
+  src: '/images/team.jpg',
+  alt: 'Giraffe Tree Service team standing in front of the company truck',
 };
 
 export const CTA_IMAGE = {
