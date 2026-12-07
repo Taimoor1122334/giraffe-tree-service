@@ -3,8 +3,8 @@ import {ResilientImage} from '../components/ResilientImage';
 import {
   COMPANY_INFO,
   GIRAFFE_PILLARS,
-  HERITAGE_IMAGE,
   HERO_IMAGE,
+  OWNER_IMAGE,
   TESTIMONIALS,
 } from '../data/treeServiceData';
 import {useRouter} from '../router/RouterContext';
@@ -69,8 +69,8 @@ export function AboutPage() {
 
             <div className="aspect-[4/3] w-full overflow-hidden rounded-[6px] bg-[#145c3e]">
               <ResilientImage
-                src={HERITAGE_IMAGE.src}
-                alt={HERITAGE_IMAGE.alt}
+                src={OWNER_IMAGE.src}
+                alt={OWNER_IMAGE.alt}
                 fallbackTitle="Giraffe Tree Service · Est. 1996"
                 loading="eager"
               />

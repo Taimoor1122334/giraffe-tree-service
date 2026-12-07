@@ -100,6 +100,11 @@ export const HERITAGE_IMAGE = {
   alt: 'Giraffe Tree Service team standing in front of the company truck',
 };
 
+export const OWNER_IMAGE = {
+  src: '/images/owner.webp',
+  alt: 'Giraffe Tree Service owners standing in front of the company truck',
+};
+
 export const CTA_IMAGE = {
   src: '/images/onsite-estimate.webp',
   alt: 'Giraffe crew member and a homeowner looking at a shade tree in the yard',
